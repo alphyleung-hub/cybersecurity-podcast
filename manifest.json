@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "mp3": "2026-11-23_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-23。<br><br>第1條新聞：OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms。<br>詳情來源：https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html<br><br>第2條新聞：Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps。<br>詳情來源：https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html<br><br>第3條新聞：A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats。<br>詳情來源：https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-        "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
-      },
-      {
-        "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-        "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
-      },
-      {
-        "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-        "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-24",
     "mp3": "2026-11-24_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-24。<br><br>第1條新聞：Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access。<br>詳情來源：https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html<br><br>第2條新聞：⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble。<br>詳情來源：https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html<br><br>第3條新聞：Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions。<br>詳情來源：https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -117,6 +98,25 @@
     "date": "2026-11-29",
     "mp3": "2026-11-29_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-29。<br><br>第1條新聞：pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts。<br>詳情來源：https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html<br><br>第2條新聞：Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign。<br>詳情來源：https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html<br><br>第3條新聞：Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control。<br>詳情來源：https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      },
+      {
+        "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+      },
+      {
+        "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "mp3": "2026-11-30_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-30。<br><br>第1條新聞：pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts。<br>詳情來源：https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html<br><br>第2條新聞：Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign。<br>詳情來源：https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html<br><br>第3條新聞：Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control。<br>詳情來源：https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
     "sources": [
       {
         "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
