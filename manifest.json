@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "mp3": "2026-11-24_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-24。<br><br>第1條新聞：Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access。<br>詳情來源：https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html<br><br>第2條新聞：⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble。<br>詳情來源：https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html<br><br>第3條新聞：Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions。<br>詳情來源：https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-        "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
-      },
-      {
-        "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-        "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html"
-      },
-      {
-        "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-        "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-25",
     "mp3": "2026-11-25_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-25。<br><br>第1條新聞：Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns。<br>詳情來源：https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html<br><br>第2條新聞：VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation。<br>詳情來源：https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html<br><br>第3條新聞：Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site。<br>詳情來源：https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -129,6 +110,25 @@
       {
         "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
         "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "mp3": "2026-12-01_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-01。<br><br>第1條新聞：USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login。<br>詳情來源：https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html<br><br>第2條新聞：Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack。<br>詳情來源：https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html<br><br>第3條新聞：Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution。<br>詳情來源：https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+        "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+      },
+      {
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+      },
+      {
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
       }
     ]
   }

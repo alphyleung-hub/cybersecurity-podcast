@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-01。
+
+第1條新聞：USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login。
+詳情來源：https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
+
+第2條新聞：Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack。
+詳情來源：https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
+
+第3條新聞：Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution。
+詳情來源：https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！
