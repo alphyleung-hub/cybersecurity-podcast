@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-02。
+
+第1條新聞：Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction。
+詳情來源：https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html
+
+第2條新聞：HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access。
+詳情來源：https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
+
+第3條新聞：New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation。
+詳情來源：https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！
