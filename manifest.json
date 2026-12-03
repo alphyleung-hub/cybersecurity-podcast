@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "mp3": "2026-11-26_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-26。<br><br>第1條新聞：Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains。<br>詳情來源：https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html<br><br>第2條新聞：U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion。<br>詳情來源：https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html<br><br>第3條新聞：Credential Remediation Is Slow When You Don’t Know What Will Break。<br>詳情來源：https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
-      },
-      {
-        "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-        "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
-      },
-      {
-        "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-        "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-27",
     "mp3": "2026-11-27_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-27。<br><br>第1條新聞：ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories。<br>詳情來源：https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html<br><br>第2條新聞：North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware。<br>詳情來源：https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html<br><br>第3條新聞：Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls。<br>詳情來源：https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -129,6 +110,25 @@
       {
         "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
         "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "mp3": "2026-12-03_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-03。<br><br>第1條新聞：Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password。<br>詳情來源：https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html<br><br>第2條新聞：8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware。<br>詳情來源：https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html<br><br>第3條新聞：Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware。<br>詳情來源：https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+      },
+      {
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+      },
+      {
+        "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+        "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
       }
     ]
   }
