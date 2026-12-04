@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-04。
+
+第1條新聞：Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns。
+詳情來源：https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+
+第2條新聞：New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets。
+詳情來源：https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+
+第3條新聞：U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs。
+詳情來源：https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！

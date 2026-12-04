@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "mp3": "2026-11-27_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-27。<br><br>第1條新聞：ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories。<br>詳情來源：https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html<br><br>第2條新聞：North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware。<br>詳情來源：https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html<br><br>第3條新聞：Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls。<br>詳情來源：https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-        "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
-      },
-      {
-        "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-        "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-      },
-      {
-        "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-        "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-28",
     "mp3": "2026-11-28_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-11-28。<br><br>第1條新聞：Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign。<br>詳情來源：https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html<br><br>第2條新聞：Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control。<br>詳情來源：https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html<br><br>第3條新聞：How to Keep Your Security Picture Current When Attackers Move at AI Speed。<br>詳情來源：https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -129,6 +110,25 @@
       {
         "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
         "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "mp3": "2026-12-04_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-04。<br><br>第1條新聞：Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns。<br>詳情來源：https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html<br><br>第2條新聞：New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets。<br>詳情來源：https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html<br><br>第3條新聞：U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs。<br>詳情來源：https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      },
+      {
+        "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+      },
+      {
+        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+        "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
       }
     ]
   }
