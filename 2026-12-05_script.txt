@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-05。
+
+第1條新聞：Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin。
+詳情來源：https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
+
+第2條新聞：GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers。
+詳情來源：https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+
+第3條新聞：Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data。
+詳情來源：https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！
