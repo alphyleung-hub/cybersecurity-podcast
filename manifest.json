@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "mp3": "2026-12-02_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-02。<br><br>第1條新聞：Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction。<br>詳情來源：https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html<br><br>第2條新聞：HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access。<br>詳情來源：https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html<br><br>第3條新聞：New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation。<br>詳情來源：https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
-      },
-      {
-        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-      },
-      {
-        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "mp3": "2026-12-03_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-03。<br><br>第1條新聞：Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password。<br>詳情來源：https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html<br><br>第2條新聞：8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware。<br>詳情來源：https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html<br><br>第3條新聞：Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware。<br>詳情來源：https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -129,6 +110,25 @@
       {
         "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
         "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "mp3": "2026-12-09_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-09。<br><br>第1條新聞：Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography。<br>詳情來源：https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html<br><br>第2條新聞：531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories。<br>詳情來源：https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html<br><br>第3條新聞：Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack。<br>詳情來源：https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+        "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+      },
+      {
+        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+      },
+      {
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
       }
     ]
   }
