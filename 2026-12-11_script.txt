@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-11。
+
+第1條新聞：SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit。
+詳情來源：https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+
+第2條新聞：GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls。
+詳情來源：https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
+
+第3條新聞：Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates。
+詳情來源：https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！
