@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-17。
+
+第1條新聞：New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions。
+詳情來源：https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+
+第2條新聞：Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls。
+詳情來源：https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+
+第3條新聞：Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself。
+詳情來源：https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！
