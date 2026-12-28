@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "mp3": "2026-12-18_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-18。<br><br>第1條新聞：Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution。<br>詳情來源：https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html<br><br>第2條新聞：ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories。<br>詳情來源：https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html<br><br>第3條新聞：PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module。<br>詳情來源：https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
-      },
-      {
-        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-      },
-      {
-        "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-19",
     "mp3": "2026-12-19_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-19。<br><br>第1條新聞：New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks。<br>詳情來源：https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html<br><br>第2條新聞：Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs。<br>詳情來源：https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html<br><br>第3條新聞：Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft。<br>詳情來源：https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -117,6 +98,25 @@
     "date": "2026-12-27",
     "mp3": "2026-12-27_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-27。<br><br>第1條新聞：Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs。<br>詳情來源：https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html<br><br>第2條新聞：WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data。<br>詳情來源：https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html<br><br>第3條新聞：INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects。<br>詳情來源：https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      },
+      {
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+      },
+      {
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "mp3": "2026-12-28_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-28。<br><br>第1條新聞：Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs。<br>詳情來源：https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html<br><br>第2條新聞：WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data。<br>詳情來源：https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html<br><br>第3條新聞：INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects。<br>詳情來源：https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
     "sources": [
       {
         "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
