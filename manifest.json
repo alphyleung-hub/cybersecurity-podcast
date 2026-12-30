@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "mp3": "2026-12-20_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-20。<br><br>第1條新聞：Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP。<br>詳情來源：https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html<br><br>第2條新聞：Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA。<br>詳情來源：https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html<br><br>第3條新聞：Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers。<br>詳情來源：https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
-      },
-      {
-        "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-      },
-      {
-        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-21",
     "mp3": "2026-12-21_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-21。<br><br>第1條新聞：Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP。<br>詳情來源：https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html<br><br>第2條新聞：Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA。<br>詳情來源：https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html<br><br>第3條新聞：Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers。<br>詳情來源：https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -129,6 +110,25 @@
       {
         "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
         "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "mp3": "2026-12-30_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-30。<br><br>第1條新聞：Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack。<br>詳情來源：https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html<br><br>第2條新聞：Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code。<br>詳情來源：https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html<br><br>第3條新聞：QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough。<br>詳情來源：https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      },
+      {
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+      },
+      {
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
       }
     ]
   }

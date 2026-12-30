@@ -1,0 +1,12 @@
+大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-30。
+
+第1條新聞：Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack。
+詳情來源：https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+
+第2條新聞：Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code。
+詳情來源：https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+
+第3條新聞：QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough。
+詳情來源：https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+
+多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！
