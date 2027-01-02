@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "mp3": "2026-12-24_IT_Cybersecurity.mp3",
-    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-24。<br><br>第1條新聞：Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner。<br>詳情來源：https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html<br><br>第2條新聞：New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords。<br>詳情來源：https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html<br><br>第3條新聞：Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords。<br>詳情來源：https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
-    "sources": [
-      {
-        "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-      },
-      {
-        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-      },
-      {
-        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-26",
     "mp3": "2026-12-26_IT_Cybersecurity.mp3",
     "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2026-12-26。<br><br>第1條新聞：INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects。<br>詳情來源：https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html<br><br>第2條新聞：Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites。<br>詳情來源：https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html<br><br>第3條新聞：Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds。<br>詳情來源：https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
@@ -129,6 +110,25 @@
       {
         "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
         "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "mp3": "2027-01-02_IT_Cybersecurity.mp3",
+    "script": "大家早晨！歡迎收聽《IT Cybersecurity 日報》！今日係 2027-01-02。<br><br>第1條新聞：AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count。<br>詳情來源：https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html<br><br>第2條新聞：ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates。<br>詳情來源：https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html<br><br>第3條新聞：Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years。<br>詳情來源：https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html<br><br>多謝大家收聽，記住保持警覺，保護好自己嘅數字資產。我哋明日再見！",
+    "sources": [
+      {
+        "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+      },
+      {
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      },
+      {
+        "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+        "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
       }
     ]
   }
